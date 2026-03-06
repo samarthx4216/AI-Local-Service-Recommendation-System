@@ -1,0 +1,22 @@
+# ── Core Data Science ──────────────────────────────────────────────────────────
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+
+# ── Deep Learning ──────────────────────────────────────────────────────────────
+tensorflow>=2.13          # includes Keras 2.x
+# tensorflow-cpu>=2.13    # uncomment if no GPU available and want smaller install
+
+# ── Web App ────────────────────────────────────────────────────────────────────
+streamlit>=1.32
+plotly>=5.18              # interactive charts in comparison tab
+
+# ── Model Serialisation ────────────────────────────────────────────────────────
+joblib>=1.3
+
+# ── Visualisation (training plots) ────────────────────────────────────────────
+matplotlib>=3.7
+
+# ── Notebook support (optional) ───────────────────────────────────────────────
+jupyter>=1.0
+ipykernel>=6.0
